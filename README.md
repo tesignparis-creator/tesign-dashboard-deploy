@@ -78,3 +78,11 @@ node tests/test_frontend.cjs
 node tests/test_charts.cjs
 
 Tests déterministes sans secrets ni appels réseau. Le déploiement doit aussi être vérifié sur les vraies sources.
+
+## Objectif personnel 2030
+
+L'onglet Objectif 2030 (`/#objectif2030`) est un scénario sur 43 mois (janvier 2027 – juillet 2030), séparé du Cap 2027 et des données réelles. Il résout le taux de croissance mensuelle pour atteindre une cible personnelle nette après une marge opérationnelle annuelle, l'IS, la réserve de trésorerie et la fiscalité de distribution. Le taux de conversion, le mix payant, le ROAS HT et la part de nouveaux clients sont des hypothèses modifiables. Les ventes réelles Shopify sont affichées séparément des objectifs HT.
+
+La cible, l'épargne réelle saisie et les hypothèses sont conservées dans `localStorage` sur ce navigateur (clé `tesign.goal2030.v1`) et jamais envoyées au serveur. Un lien avec fragment `#objectif2030?target=...` peut préremplir cette cible ; le fragment est retiré de l'adresse après lecture. Un relevé daté Shopify facultatif peut être lu du même fragment et conservé localement pour les périodes dont le connecteur est plus ancien. Ne pas inscrire d'objectif personnel ou de relevé privé dans le dépôt. Le calcul n'est ni un bénéfice acquis ni une autorisation de distribuer les fonds.
+
+Test : `node tests/test_goal2030.cjs`.
