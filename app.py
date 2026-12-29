@@ -2169,6 +2169,7 @@ def make_handler(cache: Cache):
         "/static/vision.js": ("vision.js", "application/javascript; charset=utf-8"),
         "/static/loading.js": ("loading.js", "application/javascript; charset=utf-8"),
         "/static/trajectory.js": ("trajectory.js", "application/javascript; charset=utf-8"),
+        "/static/goal2030.js": ("goal2030.js", "application/javascript; charset=utf-8"),
         "/static/annual-summary.js": ("annual-summary.js", "application/javascript; charset=utf-8"),
         "/static/annual-forecast.js": ("annual-forecast.js", "application/javascript; charset=utf-8"),
         "/static/annual-view.js": ("annual-view.js", "application/javascript; charset=utf-8"),
